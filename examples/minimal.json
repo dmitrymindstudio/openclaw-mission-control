@@ -1,0 +1,35 @@
+{
+  "meta": { "version": "1.0" },
+  "user": { "name": "User", "initial": "U", "timezone": "UTC" },
+  "branding": { "appName": "Mission Control", "accentColor": "#4d7eff" },
+  "mission": null,
+  "agents": [
+    { "id": "agent", "name": "Agent", "role": "General Assistant", "description": "Primary AI agent", "icon": "A", "color": "#4d7eff", "isMain": true }
+  ],
+  "screens": {
+    "core": ["tasks", "calendar", "memory", "docs", "projects", "team"],
+    "optional": [],
+    "custom": []
+  },
+  "taskBoard": {
+    "columns": [
+      { "id": "backlog", "label": "Backlog", "dotColor": "#444455", "order": 1 },
+      { "id": "in-progress", "label": "In Progress", "dotColor": "#4d7eff", "order": 2 },
+      { "id": "review", "label": "Review", "dotColor": "#f97316", "order": 3 },
+      { "id": "done", "label": "Done", "dotColor": "#22c55e", "order": 4 }
+    ],
+    "defaultAssignee": "U",
+    "enableRecurring": false
+  },
+  "projects": [],
+  "docTypes": [
+    { "name": "Planning", "color": "#a855f7", "bg": "#1a1030" },
+    { "name": "Architecture", "color": "#4d7eff", "bg": "#0d1a3a" },
+    { "name": "Content", "color": "#22c55e", "bg": "#091e12" },
+    { "name": "PRDs", "color": "#f97316", "bg": "#2a1205" },
+    { "name": "Research", "color": "#14b8a6", "bg": "#091c1e" },
+    { "name": "Other", "color": "#888", "bg": "#1a1a22" }
+  ],
+  "heartbeat": { "checkTaskBoard": true, "logActivity": true, "customChecks": [] },
+  "theme": { "mode": "dark", "overrides": {} }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": { "version": "1.0" },
+  "user": { "name": "Sarah", "initial": "S", "timezone": "America/New_York", "role": "Product Manager", "org": "Stripe" },
+  "branding": { "appName": "Mission Control", "accentColor": "#4d7eff" },
+  "mission": "Ship products that make internet commerce more accessible for every business on the planet",
+  "agents": [
+    { "id": "ada", "name": "Ada", "role": "PM Assistant", "description": "Primary agent — task management, research, docs", "icon": "A", "color": "#4d7eff", "isMain": true, "model": "claude-opus-4-6" },
+    { "id": "scout", "name": "Scout", "role": "Competitive Research", "description": "Monitors competitors, surfaces insights", "icon": "🧭", "color": "#a855f7", "isMain": false },
+    { "id": "quill", "name": "Quill", "role": "Document Writer", "description": "Drafts PRDs, specs, memos, and strategy docs", "icon": "✒️", "color": "#14b8a6", "isMain": false }
+  ],
+  "screens": {
+    "core": ["tasks", "calendar", "memory", "docs", "projects", "team"],
+    "optional": ["office"],
+    "custom": [
+      { "id": "roadmap", "label": "Roadmap", "icon": "calendar", "description": "Timeline view of feature milestones and launch dates", "template": "calendar" },
+      { "id": "stakeholders", "label": "Stakeholders", "icon": "team", "description": "Key people, their interests, and communication cadence", "template": "grid" },
+      { "id": "metrics", "label": "Metrics", "icon": "default", "description": "KPIs, OKR tracking, and metric definitions", "template": "grid" },
+      { "id": "research", "label": "User Research", "icon": "default", "description": "Interview notes, insights, and synthesis", "template": "list" }
+    ]
+  },
+  "taskBoard": {
+    "columns": [
+      { "id": "backlog", "label": "Backlog", "dotColor": "#444455", "order": 1 },
+      { "id": "in-progress", "label": "In Progress", "dotColor": "#4d7eff", "order": 2 },
+      { "id": "review", "label": "Review", "dotColor": "#f97316", "order": 3 },
+      { "id": "done", "label": "Done", "dotColor": "#22c55e", "order": 4 }
+    ],
+    "defaultAssignee": "S",
+    "enableRecurring": true
+  },
+  "projects": [
+    { "name": "Checkout V2", "description": "Redesigned checkout flow with one-click purchase", "color": "#4d7eff", "status": "active" },
+    { "name": "Enterprise Dashboard", "description": "Analytics and admin panel for enterprise customers", "color": "#a855f7", "status": "active" },
+    { "name": "API Platform", "description": "Developer experience improvements and new endpoints", "color": "#22c55e", "status": "active" }
+  ],
+  "docTypes": [
+    { "name": "PRDs", "color": "#4d7eff", "bg": "#0d1a3a" },
+    { "name": "Strategy", "color": "#a855f7", "bg": "#1a1030" },
+    { "name": "Meeting Notes", "color": "#22c55e", "bg": "#091e12" },
+    { "name": "Research Brief", "color": "#14b8a6", "bg": "#091c1e" },
+    { "name": "Memo", "color": "#f97316", "bg": "#2a1205" },
+    { "name": "Other", "color": "#888", "bg": "#1a1a22" }
+  ],
+  "heartbeat": { "checkTaskBoard": true, "logActivity": true, "customChecks": ["Check email for stakeholder updates", "Review upcoming calendar events"] },
+  "theme": { "mode": "dark", "overrides": {} }
+}

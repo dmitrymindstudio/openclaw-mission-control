@@ -1,0 +1,44 @@
+{
+  "meta": { "version": "1.0" },
+  "user": { "name": "Mia", "initial": "M", "timezone": "America/Chicago", "role": "YouTuber & Writer", "org": null },
+  "branding": { "appName": "Creator HQ", "accentColor": "#f472b6" },
+  "mission": "Build the most helpful AI content library on the internet",
+  "agents": [
+    { "id": "muse", "name": "Muse", "role": "Creative Partner", "description": "Primary agent — writing, ideation, scheduling", "icon": "🎨", "color": "#f472b6", "isMain": true, "model": "claude-opus-4-6" },
+    { "id": "lens", "name": "Lens", "role": "Research & Trends", "description": "Finds trending topics, competitive analysis", "icon": "🔍", "color": "#a855f7", "isMain": false }
+  ],
+  "screens": {
+    "core": ["tasks", "calendar", "memory", "docs", "projects", "team"],
+    "optional": ["office"],
+    "custom": [
+      { "id": "content-calendar", "label": "Content Calendar", "description": "Publishing schedule across YouTube, newsletter, and social", "template": "calendar" },
+      { "id": "drafts", "label": "Drafts", "description": "Work-in-progress content pipeline from idea to published", "template": "kanban" },
+      { "id": "analytics", "label": "Analytics", "description": "View counts, subscriber growth, engagement metrics", "template": "grid" }
+    ]
+  },
+  "taskBoard": {
+    "columns": [
+      { "id": "ideas", "label": "Ideas", "dotColor": "#a855f7", "order": 0 },
+      { "id": "backlog", "label": "Backlog", "dotColor": "#444455", "order": 1 },
+      { "id": "in-progress", "label": "Creating", "dotColor": "#f472b6", "order": 2 },
+      { "id": "review", "label": "Editing", "dotColor": "#f97316", "order": 3 },
+      { "id": "done", "label": "Published", "dotColor": "#22c55e", "order": 4 }
+    ],
+    "defaultAssignee": "M",
+    "enableRecurring": true
+  },
+  "projects": [
+    { "name": "YouTube Channel", "description": "Weekly videos on AI tools and workflows", "color": "#e05555", "status": "active" },
+    { "name": "Newsletter", "description": "Substack weekly — AI insights and tutorials", "color": "#4d7eff", "status": "active" },
+    { "name": "Course", "description": "OpenClaw masterclass for beginners", "color": "#22c55e", "status": "active" }
+  ],
+  "docTypes": [
+    { "name": "Script", "color": "#f472b6", "bg": "#2a0e1e" },
+    { "name": "Blog Post", "color": "#22c55e", "bg": "#091e12" },
+    { "name": "Newsletter", "color": "#4d7eff", "bg": "#0d1a3a" },
+    { "name": "Social Copy", "color": "#f97316", "bg": "#2a1205" },
+    { "name": "Other", "color": "#888", "bg": "#1a1a22" }
+  ],
+  "heartbeat": { "checkTaskBoard": true, "logActivity": true, "customChecks": ["Check YouTube Studio for new comments", "Monitor newsletter subscriber count"] },
+  "theme": { "mode": "dark", "overrides": {} }
+}

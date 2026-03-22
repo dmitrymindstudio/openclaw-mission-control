@@ -1,0 +1,47 @@
+{
+  "meta": { "version": "1.0" },
+  "user": { "name": "Alex", "initial": "A", "timezone": "America/Los_Angeles", "role": "Founder & CEO", "org": "Stealth" },
+  "branding": { "appName": "Command Center", "accentColor": "#f97316" },
+  "mission": "Build an autonomous AI-powered company that generates revenue 24/7",
+  "agents": [
+    { "id": "chief", "name": "Chief", "role": "Chief of Staff", "description": "Primary agent — strategy, coordination, delegation", "icon": "⚡", "color": "#f97316", "isMain": true, "model": "claude-opus-4-6" },
+    { "id": "builder", "name": "Builder", "role": "Engineering", "description": "Writes code, deploys, maintains infrastructure", "icon": "🔨", "color": "#22c55e", "isMain": false },
+    { "id": "scout", "name": "Scout", "role": "Market Research", "description": "Competitive intel, market analysis, lead generation", "icon": "🧭", "color": "#a855f7", "isMain": false },
+    { "id": "writer", "name": "Writer", "role": "Content & Comms", "description": "Blog posts, emails, pitch decks, investor updates", "icon": "✒️", "color": "#14b8a6", "isMain": false }
+  ],
+  "screens": {
+    "core": ["tasks", "calendar", "memory", "docs", "projects", "team"],
+    "optional": ["office"],
+    "custom": [
+      { "id": "revenue", "label": "Revenue", "description": "MRR, churn, LTV, and revenue tracking", "template": "grid" },
+      { "id": "pipeline", "label": "Pipeline", "description": "Customer pipeline — leads, trials, conversions", "template": "kanban" },
+      { "id": "investors", "label": "Investors", "description": "Investor relations, update history, and cap table notes", "template": "list" }
+    ]
+  },
+  "taskBoard": {
+    "columns": [
+      { "id": "backlog", "label": "Backlog", "dotColor": "#444455", "order": 1 },
+      { "id": "in-progress", "label": "In Progress", "dotColor": "#f97316", "order": 2 },
+      { "id": "review", "label": "Review", "dotColor": "#a855f7", "order": 3 },
+      { "id": "done", "label": "Done", "dotColor": "#22c55e", "order": 4 }
+    ],
+    "defaultAssignee": "A",
+    "enableRecurring": true
+  },
+  "projects": [
+    { "name": "Product", "description": "Core product development and feature roadmap", "color": "#f97316", "status": "active" },
+    { "name": "Growth", "description": "Marketing, content, SEO, and user acquisition", "color": "#22c55e", "status": "active" },
+    { "name": "Fundraising", "description": "Seed round — deck, outreach, meetings", "color": "#4d7eff", "status": "active" },
+    { "name": "Operations", "description": "Infra, legal, finance, hiring", "color": "#a855f7", "status": "active" }
+  ],
+  "docTypes": [
+    { "name": "Pitch Deck", "color": "#f97316", "bg": "#2a1205" },
+    { "name": "Investor Memo", "color": "#4d7eff", "bg": "#0d1a3a" },
+    { "name": "Product Spec", "color": "#a855f7", "bg": "#1a1030" },
+    { "name": "Customer Email", "color": "#22c55e", "bg": "#091e12" },
+    { "name": "Blog Post", "color": "#14b8a6", "bg": "#091c1e" },
+    { "name": "Other", "color": "#888", "bg": "#1a1a22" }
+  ],
+  "heartbeat": { "checkTaskBoard": true, "logActivity": true, "customChecks": ["Check email for investor replies", "Monitor Stripe dashboard for new revenue"] },
+  "theme": { "mode": "dark", "overrides": {} }
+}

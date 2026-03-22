@@ -1,0 +1,42 @@
+{
+  "meta": { "version": "1.0" },
+  "user": { "name": "Jake", "initial": "J", "timezone": "Europe/London", "role": "Senior SWE", "org": "Vercel" },
+  "branding": { "appName": "Mission Control", "accentColor": "#22c55e" },
+  "mission": "Build reliable, fast systems and ship every week",
+  "agents": [
+    { "id": "jarvis", "name": "Jarvis", "role": "Coding Assistant", "description": "Primary agent — code, architecture, debugging", "icon": "J", "color": "#22c55e", "isMain": true, "model": "claude-opus-4-6" },
+    { "id": "sentinel", "name": "Sentinel", "role": "Ops Monitor", "description": "Watches deployments, alerts on incidents", "icon": "🛡️", "color": "#e05555", "isMain": false }
+  ],
+  "screens": {
+    "core": ["tasks", "calendar", "memory", "docs", "projects", "team"],
+    "optional": [],
+    "custom": [
+      { "id": "deploys", "label": "Deploys", "description": "Deployment history, rollback status, and release notes", "template": "list" },
+      { "id": "reviews", "label": "Code Reviews", "description": "Open PRs, review requests, and merge queue", "template": "kanban" },
+      { "id": "incidents", "label": "Incidents", "description": "Active incidents, severity, and post-mortem status", "template": "list" }
+    ]
+  },
+  "taskBoard": {
+    "columns": [
+      { "id": "backlog", "label": "Backlog", "dotColor": "#444455", "order": 1 },
+      { "id": "in-progress", "label": "In Progress", "dotColor": "#22c55e", "order": 2 },
+      { "id": "review", "label": "Code Review", "dotColor": "#f97316", "order": 3 },
+      { "id": "done", "label": "Shipped", "dotColor": "#4d7eff", "order": 4 }
+    ],
+    "defaultAssignee": "J",
+    "enableRecurring": false
+  },
+  "projects": [
+    { "name": "Edge Runtime v3", "description": "Next-gen edge compute runtime with streaming support", "color": "#22c55e", "status": "active" },
+    { "name": "API Gateway", "description": "Rate limiting, auth, and routing overhaul", "color": "#4d7eff", "status": "active" }
+  ],
+  "docTypes": [
+    { "name": "ADR", "color": "#4d7eff", "bg": "#0d1a3a" },
+    { "name": "Post-mortem", "color": "#e05555", "bg": "#2a0e0e" },
+    { "name": "API Spec", "color": "#22c55e", "bg": "#091e12" },
+    { "name": "RFC", "color": "#a855f7", "bg": "#1a1030" },
+    { "name": "Other", "color": "#888", "bg": "#1a1a22" }
+  ],
+  "heartbeat": { "checkTaskBoard": true, "logActivity": true, "customChecks": ["Check CI/CD pipeline status", "Monitor error rates"] },
+  "theme": { "mode": "dark", "overrides": {} }
+}
